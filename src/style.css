@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom CSS utilities */
+@layer utilities {
+  .bg-image-cover {
+    background-size: cover;
+    background-position: center;
+  }
+  
+  .bg-image-contain {
+    background-size: contain;
+    background-repeat: no-repeat;
+  }
+  
+  .bg-image-fixed {
+    background-attachment: fixed;
+  }
+  
+  .nav-link-enhanced {
+    @apply relative px-4 py-2 rounded-lg transition-all duration-300 ease-in-out;
+  }
+  
+  .nav-link-enhanced:hover {
+    @apply transform scale-105 bg-gradient-to-r from-primary/20 to-blue-600/20;
+  }
+  
+  .text-gradient {
+    @apply bg-gradient-to-r from-primary to-blue-600 bg-clip-text text-transparent;
+  }
+  
+  .btn-primary {
+    @apply bg-gradient-to-r from-primary to-blue-600 hover:from-blue-600 hover:to-primary text-white font-semibold py-3 px-6 rounded-lg transform transition-all duration-300 hover:scale-105 hover:shadow-lg;
+  }
+  
+  .btn-secondary {
+    @apply bg-gradient-to-r from-secondary to-yellow-500 hover:from-yellow-500 hover:to-secondary text-neutral font-semibold py-3 px-6 rounded-lg transform transition-all duration-300 hover:scale-105 hover:shadow-lg;
+  }
+  
+  .card-hover {
+    @apply transform transition-all duration-300 hover:scale-105 hover:shadow-xl;
+  }
+}
+
+/* Layout fixes */
+main {
+  min-height: 100vh;
+  padding-bottom: 5rem;
+}
+
+footer {
+  position: relative;
+  z-index: 10;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Hero background pattern - safe alternative */
+.hero-pattern {
+  background-image: 
+    radial-gradient(circle at 25% 25%, rgba(255,255,255,0.1) 1px, transparent 1px),
+    radial-gradient(circle at 75% 75%, rgba(255,255,255,0.1) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
