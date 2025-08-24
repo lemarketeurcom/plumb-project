@@ -15,6 +15,12 @@ export default {
       fontFamily: {
         'sans': ['Inter', 'system-ui', 'sans-serif'],
       },
+      backgroundImage: {
+        'hero-pattern': "radial-gradient(circle at 25% 25%, rgba(255,255,255,0.1) 1px, transparent 1px), radial-gradient(circle at 75% 75%, rgba(255,255,255,0.1) 1px, transparent 1px)"
+      },
+      backgroundSize: {
+        'pattern': '60px 60px',
+      },
       animation: {
         'fade-in': 'fadeIn 0.5s ease-in-out',
         'scale-hover': 'scaleHover 0.2s ease-in-out',
